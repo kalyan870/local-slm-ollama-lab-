@@ -7,3 +7,10 @@ The original project notes list a [hosted showcase](https://local-slm-ollama-lab
 ![Local SLM workflow](rag%20for%20local-slm-ollama-lab.png)
 
 This snapshot does not contain the app source or local setup files. Use the canonical repository to run and maintain the project.
+
+## Architecture
+
+
+![local-slm-ollama-lab- architecture map](docs/images/local-slm-ollama-lab-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/local-slm-ollama-lab-architecture.svg)
